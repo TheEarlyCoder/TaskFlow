@@ -1,7 +1,7 @@
 
-# TaskFlow — MERN Todo Manager
+# TaskFlow — Todo Manager
 
-A full-stack Todo Manager built with the MERN stack, featuring secure authentication, task management, status filtering, and interactive analytics in a responsive dark-themed UI.
+A full-stack Todo Manager, featuring secure authentication, task management, status filtering, and interactive analytics in a responsive dark-themed UI.
 
 ## ✨ Features
 
